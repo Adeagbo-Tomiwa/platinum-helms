@@ -1,0 +1,42 @@
+cd C:\xampp\htdocs\PlatinumHelms\migrations
+php migrate.php
+
+http://localhost/PlatinumHelms/migrations/migrate.php
+
+003_create_cars_table.sql
+004_create_leads_table.sql
+005_add_status_to_leads.sql
+
+
+
+🧰 Step 5 — Add new migrations later
+
+Whenever you make DB changes, create a new .sql file with a new number and clear name:
+
+Example:
+
+003_create_cars_table.sql
+004_create_leads_table.sql
+005_add_status_to_leads.sql
+
+
+Then just run:
+
+php migrate.php
+
+
+It will automatically detect and apply only the new files.
+
+⚡ Pro Tips
+
+Keep each .sql file idempotent where possible (safe to run multiple times).
+
+Always test new migration files on your local DB first.
+
+Add migrations/ to your Git repo — but never the migrations table content.
+
+You can easily extend migrate.php to support:
+
+--rollback (undo last batch)
+
+--status (list applied migrations)

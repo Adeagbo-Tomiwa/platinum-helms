@@ -1,0 +1,11 @@
+CREATE TABLE IF NOT EXISTS cars (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  make VARCHAR(100) NOT NULL,
+  model VARCHAR(100) NOT NULL,
+  year YEAR NOT NULL,
+  price DECIMAL(15,2) NOT NULL,
+  status ENUM('available','sold','reserved') DEFAULT 'available',
+  image VARCHAR(255) DEFAULT NULL,
+  description TEXT,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+) ENGINE=InnoDB;
