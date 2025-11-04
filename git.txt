@@ -1,0 +1,21 @@
+cd C:\xampp\htdocs\PlatinumHelms
+
+git fetch origin main
+git pull origin main --allow-unrelated-histories
+git add .
+git commit -m "Initial project upload"
+git push -u origin main
+
+git fetch origin main → Downloads any existing data from your GitHub repo.
+
+git pull origin main --allow-unrelated-histories → Merges your local project with the GitHub repo’s files (like README.md).
+
+git add . → Stages all your project files.
+
+git commit -m "Initial project upload" → Saves your project snapshot.
+
+git push -u origin main → Uploads everything to your GitHub repository.
+
+git add .
+git commit -m "Updated feature"
+git push

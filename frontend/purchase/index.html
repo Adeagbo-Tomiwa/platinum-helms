@@ -1,44 +1,78 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Platinum Helms - Purchase</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
-
-    * {
-      font-family: 'Inter', sans-serif;
-    }
-
-    .hero-bg {
-        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-        url('https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=2070&auto=format&fit=crop') center/cover;
-        min-height: 70vh;
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platinum Helms - The Future of Luxury Automotive</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Inter', sans-serif;
         }
         
-
-    .mobile-menu {
-      transform: translateX(100%);
-      transition: transform 0.3s ease-in-out;
-    }
-
-    .mobile-menu.active {
-      transform: translateX(0);
-    }
-
-    .nav-link {
-      transition: all 0.3s ease;
-    }
-
-    .nav-link:hover {
-      color: #ffffff;
-    }
-  </style>
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                        url('https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=2070&auto=format&fit=crop') center/cover;
+            min-height: 100vh;
+        }
+        
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+        }
+        
+        .nav-link {
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #ffffff;
+        }
+        
+        .btn-primary {
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateX(5px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.2);
+        }
+        
+        .btn-secondary {
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary:hover {
+            background: white;
+            color: black;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+        }
+        
+        .whatsapp-btn {
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(37, 211, 102, 0.4);
+        }
+        
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(37, 211, 102, 0.6);
+        }
+        
+        .mobile-menu {
+            transform: translateX(100%);
+            transition: transform 0.3s ease-in-out;
+        }
+        
+        .mobile-menu.active {
+            transform: translateX(0);
+        }
+    </style>
 </head>
 <body class="bg-black text-white">
-   <!-- Navigation -->
+      <!-- Navigation -->
     <nav class="fixed top-0 w-full z-50 bg-black/90 backdrop-blur-md">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
@@ -56,12 +90,12 @@
                 
                 <!-- Desktop Navigation -->
                 <div class="hidden lg:flex items-center space-x-8">
-                    <a href="#home" class="nav-link text-gray-300 hover:text-white font-medium">Home</a>
-                    <a href="#purchase" class="nav-link text-gray-300 hover:text-white font-medium">Purchase</a>
-                    <a href="#importation" class="nav-link text-gray-300 hover:text-white font-medium">Importation</a>
-                    <a href="#financing" class="nav-link text-gray-300 hover:text-white font-medium">Financing</a>
-                    <a href="#about" class="nav-link text-gray-300 hover:text-white font-medium">About Us</a>
-                    <a href="#contact" class="nav-link text-gray-300 hover:text-white font-medium">Contact</a>
+                    <a href="../" class="nav-link text-gray-300 hover:text-white font-medium">Home</a>
+                    <a href="#" class="nav-link text-gray-300 hover:text-white font-medium">Purchase</a>
+                    <a href="./importation" class="nav-link text-gray-300 hover:text-white font-medium">Importation</a>
+                    <a href="./financing" class="nav-link text-gray-300 hover:text-white font-medium">Financing</a>
+                    <a href="./about" class="nav-link text-gray-300 hover:text-white font-medium">About Us</a>
+                    <a href="./contact" class="nav-link text-gray-300 hover:text-white font-medium">Contact</a>
                 </div>
                 
                 <!-- Mobile Menu Button -->
@@ -82,29 +116,226 @@
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
                 </svg>
             </button>
-            <a href="#home" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Home</a>
-            <a href="#purchase" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Purchase</a>
-            <a href="#importation" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Importation</a>
-            <a href="#financing" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Financing</a>
-            <a href="#about" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">About Us</a>
-            <a href="#contact" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Contact</a>
+            <a href="../" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Home</a>
+            <a href="#" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Purchase</a>
+            <a href="./importation" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Importation</a>
+            <a href="./financing" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Financing</a>
+            <a href="./about" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">About Us</a>
+            <a href="./contact" class="mobile-nav-link text-2xl font-medium text-gray-300 hover:text-white">Contact</a>
         </div>
     </div>
 
-  <!-- Purchase Hero Section -->
-  <section id="purchase" class="hero-bg flex items-center justify-center text-center px-6 sm:px-10 lg:px-20">
-    <div class="max-w-3xl mx-auto mt-28 sm:mt-32">
-      <h1 class="text-5xl text-left sm:text-6xl lg:text-7xl font-extrabold leading-tight mb-6">
-        Find Your Perfect Vehicle
-      </h1>
-      <p class="text-lg text-left sm:text-xl text-gray-200 font-medium max-w-2xl mx-auto">
-        Browse our exclusive collection of luxury vehicles and discover the one
-        that speaks to you.
-      </p>
-    </div>
-  </section>
+    <!-- Purchase Page Hero -->
+    <section id="purchase" class="relative pt-20 min-h-screen">
+        <div class="absolute inset-0 bg-cover bg-center" 
+             style="background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1617814076367-b759c7d7e738?q=80&w=2070&auto=format&fit=crop');">
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-40">
+            <div class="max-w-4xl">
+                <h1 class="text-5xl sm:text-6xl lg:text-7xl xl:text-8xl font-black leading-tight mb-8 text-white">
+                    Find Your Perfect Vehicle
+                </h1>
+                
+                <p class="text-lg sm:text-xl lg:text-2xl text-white mb-12 max-w-3xl leading-relaxed">
+                    Browse our exclusive collection of luxury vehicles and discover the one that speaks to you.
+                </p>
+            </div>
+        </div>
+    </section>
 
- <!-- Footer -->
+     <!-- Vehicle Filter Section -->
+    <section class="bg-white py-8 lg:py-12 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Filter Header -->
+            <div class="flex items-center mb-6">
+                <svg class="w-5 h-5 mr-2 text-gray-700" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"></path>
+                </svg>
+                <h3 class="text-base lg:text-lg font-bold text-gray-900 uppercase tracking-wide">Filter By:</h3>
+            </div>
+            
+            <!-- Filter Dropdowns Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4 mb-6">
+                <!-- All Brands -->
+                <div class="relative">
+                    <select class="w-full appearance-none bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 pr-10 text-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:border-transparent cursor-pointer text-sm lg:text-base">
+                        <option>All Brands</option>
+                        <option>Mercedes-Benz</option>
+                        <option>BMW</option>
+                        <option>Audi</option>
+                        <option>Lexus</option>
+                        <option>Range Rover</option>
+                        <option>Porsche</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </div>
+                
+                <!-- All Categories -->
+                <div class="relative">
+                    <select class="w-full appearance-none bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 pr-10 text-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:border-transparent cursor-pointer text-sm lg:text-base">
+                        <option>All Categories</option>
+                        <option>Sedan</option>
+                        <option>SUV</option>
+                        <option>Coupe</option>
+                        <option>Sports Car</option>
+                        <option>Convertible</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </div>
+                
+                <!-- All Years -->
+                <div class="relative">
+                    <select class="w-full appearance-none bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 pr-10 text-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:border-transparent cursor-pointer text-sm lg:text-base">
+                        <option>All Years</option>
+                        <option>2025</option>
+                        <option>2024</option>
+                        <option>2023</option>
+                        <option>2022</option>
+                        <option>2021</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </div>
+                
+                <!-- All Conditions -->
+                <div class="relative">
+                    <select class="w-full appearance-none bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 pr-10 text-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:border-transparent cursor-pointer text-sm lg:text-base">
+                        <option>All Conditions</option>
+                        <option>New</option>
+                        <option>Used</option>
+                        <option>Certified Pre-Owned</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </div>
+                
+                <!-- Search Input (spans 2 columns on larger screens) -->
+                <div class="relative sm:col-span-2 lg:col-span-3 xl:col-span-1">
+                    <input type="text" 
+                           placeholder="Search by model or brand..." 
+                           class="w-full bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 pr-10 text-gray-700 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:border-transparent text-sm lg:text-base">
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                    </svg>
+                </div>
+            </div>
+            
+            <!-- Second Row Filters -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
+                <!-- All Vehicles -->
+                <div class="relative">
+                    <select class="w-full appearance-none bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 pr-10 text-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:border-transparent cursor-pointer text-sm lg:text-base">
+                        <option>All Vehicles</option>
+                        <option>Available Now</option>
+                        <option>Coming Soon</option>
+                        <option>Reserved</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </div>
+                
+                <!-- All Prices -->
+                <div class="relative">
+                    <select class="w-full appearance-none bg-gray-50 border border-gray-200 rounded-lg px-4 py-3 pr-10 text-gray-700 focus:outline-none focus:ring-2 focus:ring-gray-300 focus:border-transparent cursor-pointer text-sm lg:text-base">
+                        <option>All Prices</option>
+                        <option>Under $50,000</option>
+                        <option>$50,000 - $100,000</option>
+                        <option>$100,000 - $150,000</option>
+                        <option>$150,000+</option>
+                    </select>
+                    <svg class="absolute right-3 top-1/2 transform -translate-y-1/2 w-5 h-5 text-gray-400 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                    </svg>
+                </div>
+            </div>
+            
+            <!-- Results and Clear Button -->
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mt-6 pt-6 border-t border-gray-200 space-y-3 sm:space-y-0">
+                <p class="text-sm lg:text-base text-gray-600 font-medium">12 vehicles found</p>
+                <button class="text-sm lg:text-base text-gray-900 font-semibold border border-gray-300 px-6 py-2 rounded-lg hover:bg-gray-50 transition-colors duration-300">
+                    Clear All Filters
+                </button>
+            </div>
+        </div>
+    </section>
+    
+
+     <!-- Vehicle Collection Section -->
+    <section id="vehicles" class="bg-white py-16 lg:py-24">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8">
+                <!-- Vehicle Card 1 - Luxury Sedan -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?q=80&w=800&auto=format&fit=crop" 
+                             alt="Luxury Sedan" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 sm:p-6 lg:p-8">
+                        <p class="text-xs sm:text-sm text-gray-500 mb-1 sm:mb-2">Luxury Sedan</p>
+                        <h3 class="text-base sm:text-xl lg:text-2xl font-bold text-gray-900 mb-2 sm:mb-3">LUX S-Class</h3>
+                        <p class="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">From $95,000</p>
+                        <button class="w-full bg-black text-white py-2.5 sm:py-3 lg:py-4 px-4 sm:px-6 rounded-lg font-semibold text-sm sm:text-base flex items-center justify-center hover:bg-gray-800 transition-colors duration-300">
+                            Learn More
+                            <svg class="ml-2 w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Vehicle Card 2 - Luxury SUV -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?q=80&w=800&auto=format&fit=crop" 
+                             alt="Luxury SUV" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 sm:p-6 lg:p-8">
+                        <p class="text-xs sm:text-sm text-gray-500 mb-1 sm:mb-2">Luxury SUV</p>
+                        <h3 class="text-base sm:text-xl lg:text-2xl font-bold text-gray-900 mb-2 sm:mb-3">LUX GLE</h3>
+                        <p class="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">From $78,000</p>
+                        <button class="w-full bg-white border-2 border-gray-900 text-gray-900 py-2.5 sm:py-3 lg:py-4 px-4 sm:px-6 rounded-lg font-semibold text-sm sm:text-base flex items-center justify-center hover:bg-gray-900 hover:text-white transition-colors duration-300">
+                            Learn More
+                            <svg class="ml-2 w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Vehicle Card 3 - Sports Car -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group col-span-2 lg:col-span-1">
+                    <div class="relative overflow-hidden aspect-[4/3]">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800&auto=format&fit=crop" 
+                             alt="Sports Car" 
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 sm:p-6 lg:p-8">
+                        <p class="text-xs sm:text-sm text-gray-500 mb-1 sm:mb-2">Sports Car</p>
+                        <h3 class="text-base sm:text-xl lg:text-2xl font-bold text-gray-900 mb-2 sm:mb-3">LUX AMG GT</h3>
+                        <p class="text-lg sm:text-xl lg:text-2xl font-bold text-gray-900 mb-4 sm:mb-6">From $125,000</p>
+                        <button class="w-full bg-white border-2 border-gray-900 text-gray-900 py-2.5 sm:py-3 lg:py-4 px-4 sm:px-6 rounded-lg font-semibold text-sm sm:text-base flex items-center justify-center hover:bg-gray-900 hover:text-white transition-colors duration-300">
+                            Learn More
+                            <svg class="ml-2 w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+  <!-- Footer -->
     <footer class="bg-black py-16 lg:py-20">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 mb-12 lg:mb-16">
