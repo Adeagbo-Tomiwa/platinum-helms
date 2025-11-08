@@ -63,8 +63,8 @@
                 
                 <!-- Desktop Navigation -->
                 <div class="hidden md:flex items-center space-x-8">
-                    <a href="../" class="nav-link text-sm text-white hover:text-red-500">Home</a>
-                    <a href="#" class="nav-link text-sm text-gray-300 hover:text-red-500">Purchase</a>
+                    <a href="../" class="nav-link text-sm text-gray-300 hover:text-red-500">Home</a>
+                    <a href="./premium/" class="nav-link text-sm text-white hover:text-red-500">Purchase</a>
                     <a href="#" class="nav-link text-sm text-gray-300 hover:text-red-500">Hypercars</a>
                     <a href="#" class="nav-link text-sm text-gray-300 hover:text-red-500">Financing</a>
                     <a href="#" class="nav-link text-sm text-gray-300 hover:text-red-500">About Us</a>
@@ -81,8 +81,8 @@
         <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-black/95 border-t border-gray-800">
             <div class="px-4 py-4 space-y-3">
-                <a href="../" class="block text-sm text-white hover:text-red-500">Home</a>
-                <a href="#" class="block text-sm text-gray-300 hover:text-red-500">Purchase</a>
+                <a href="../" class="block text-sm text-gray-300 hover:text-red-500">Home</a>
+                <a href="./premium/" class="block text-sm text-white hover:text-red-500">Purchase</a>
                 <a href="#" class="block text-sm text-gray-300 hover:text-red-500">Hypercars</a>
                 <a href="#" class="block text-sm text-gray-300 hover:text-red-500">Financing</a>
                 <a href="#" class="block text-sm text-gray-300 hover:text-red-500">About Us</a>
@@ -256,38 +256,37 @@
         </div>
 
         <!-- Vehicle Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+        <div class="grid grid-cols-2 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 mb-12">
             
             <!-- Vehicle Card 1 -->
             <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
                 <div class="relative">
                     <img src="https://images.unsplash.com/photo-1617531653520-bd466a18f2a8?w=600&h=400&fit=crop" 
                          alt="Corolla Cross" 
-                         class="w-full h-56 object-cover">
-                    <div class="absolute top-3 left-3">
-                        <span class="badge-new bg-red-600 text-white text-xs px-3 py-1 rounded-full">New</span>
+                         class="w-full h-40 md:h-56 object-cover">
+                    <div class="absolute top-2 md:top-3 left-2 md:left-3">
+                        <span class="badge-new bg-red-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">New</span>
                     </div>
-                    <div class="absolute bottom-3 left-3 flex gap-2">
-                        <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">Popular</span>
-                        <span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full">Most Searched</span>
+                    <div class="absolute bottom-2 md:bottom-3 left-2 md:left-3 flex gap-1 md:gap-2">
+                        <span class="bg-red-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">Popular</span>
+                        <span class="hidden md:inline bg-blue-600 text-white text-xs px-3 py-1 rounded-full">Most Searched</span>
                     </div>
                 </div>
-                <div class="p-5">
+                <div class="p-3 md:p-5">
                     <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Toyota</p>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">Corolla Cross</h3>
-                    <div class="flex items-baseline mb-3">
-                        <span class="text-2xl font-bold text-gray-900">$35,</span>
-                        <span class="text-lg font-bold text-gray-900">000</span>
-                        <span class="text-sm text-gray-500 ml-2">inc</span>
+                    <h3 class="text-sm md:text-lg font-bold text-gray-900 mb-2">Corolla Cross</h3>
+                    <div class="flex items-baseline mb-2 md:mb-3">
+                        <span class="text-xl md:text-2xl font-bold text-gray-900">$35,</span>
+                        <span class="text-base md:text-lg font-bold text-gray-900">000</span>
                     </div>
-                    <div class="flex items-center text-xs text-gray-500 mb-4">
+                    <div class="hidden md:flex items-center text-xs text-gray-500 mb-4">
                         <span>Petrol</span>
                         <span class="mx-2">•</span>
                         <span>Hybrid</span>
                         <span class="mx-2">•</span>
                         <span>0 km</span>
                     </div>
-                    <ul class="space-y-2 mb-4">
+                    <ul class="hidden md:block space-y-2 mb-4">
                         <li class="flex items-center text-xs text-gray-600">
                             <i class="fas fa-check-circle text-red-600 mr-2"></i>
                             Toyota Safety Sense
@@ -298,11 +297,11 @@
                         </li>
                     </ul>
                     <div class="flex gap-2">
-                        <button class="flex-1 bg-black text-white py-2 rounded-lg text-sm font-semibold hover:bg-gray-800 transition">
-                            View Details
-                            <i class="fas fa-arrow-right ml-2"></i>
+                        <button onclick="openModal(0)" class="flex-1 bg-black text-white py-2 rounded-lg text-xs md:text-sm font-semibold hover:bg-gray-800 transition">
+                            View
+                            <i class="fas fa-arrow-right ml-1 md:ml-2"></i>
                         </button>
-                        <button class="px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                        <button class="hidden md:block px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
                             <i class="far fa-heart text-gray-600"></i>
                         </button>
                     </div>
@@ -314,31 +313,29 @@
                 <div class="relative">
                     <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=600&h=400&fit=crop" 
                          alt="Camry LE" 
-                         class="w-full h-56 object-cover">
-                    <div class="absolute top-3 left-3">
-                        <span class="badge-new bg-red-600 text-white text-xs px-3 py-1 rounded-full">2025</span>
+                         class="w-full h-40 md:h-56 object-cover">
+                    <div class="absolute top-2 md:top-3 left-2 md:left-3">
+                        <span class="badge-new bg-red-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">2025</span>
                     </div>
-                    <div class="absolute bottom-3 left-3 flex gap-2">
-                        <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">Popular</span>
-                        <span class="bg-blue-600 text-white text-xs px-3 py-1 rounded-full">Most Searched</span>
+                    <div class="absolute bottom-2 md:bottom-3 left-2 md:left-3 flex gap-1 md:gap-2">
+                        <span class="bg-red-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">Popular</span>
                     </div>
                 </div>
-                <div class="p-5">
+                <div class="p-3 md:p-5">
                     <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Toyota</p>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">Camry LE</h3>
-                    <div class="flex items-baseline mb-3">
-                        <span class="text-2xl font-bold text-gray-900">$30,</span>
-                        <span class="text-lg font-bold text-gray-900">000</span>
-                        <span class="text-sm text-gray-500 ml-2">inc</span>
+                    <h3 class="text-sm md:text-lg font-bold text-gray-900 mb-2">Camry LE</h3>
+                    <div class="flex items-baseline mb-2 md:mb-3">
+                        <span class="text-xl md:text-2xl font-bold text-gray-900">$30,</span>
+                        <span class="text-base md:text-lg font-bold text-gray-900">000</span>
                     </div>
-                    <div class="flex items-center text-xs text-gray-500 mb-4">
+                    <div class="hidden md:flex items-center text-xs text-gray-500 mb-4">
                         <span>Petrol</span>
                         <span class="mx-2">•</span>
                         <span>Hybrid</span>
                         <span class="mx-2">•</span>
                         <span>10,000 km</span>
                     </div>
-                    <ul class="space-y-2 mb-4">
+                    <ul class="hidden md:block space-y-2 mb-4">
                         <li class="flex items-center text-xs text-gray-600">
                             <i class="fas fa-check-circle text-red-600 mr-2"></i>
                             Hybrid Engine
@@ -349,11 +346,11 @@
                         </li>
                     </ul>
                     <div class="flex gap-2">
-                        <button class="flex-1 bg-black text-white py-2 rounded-lg text-sm font-semibold hover:bg-gray-800 transition">
-                            View Details
-                            <i class="fas fa-arrow-right ml-2"></i>
+                        <button onclick="openModal(1)" class="flex-1 bg-black text-white py-2 rounded-lg text-xs md:text-sm font-semibold hover:bg-gray-800 transition">
+                            View
+                            <i class="fas fa-arrow-right ml-1 md:ml-2"></i>
                         </button>
-                        <button class="px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                        <button class="hidden md:block px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
                             <i class="far fa-heart text-gray-600"></i>
                         </button>
                     </div>
@@ -365,30 +362,29 @@
                 <div class="relative">
                     <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=600&h=400&fit=crop" 
                          alt="S-Class Premium" 
-                         class="w-full h-56 object-cover">
-                    <div class="absolute top-3 left-3">
-                        <span class="badge-new bg-red-600 text-white text-xs px-3 py-1 rounded-full">2025</span>
+                         class="w-full h-40 md:h-56 object-cover">
+                    <div class="absolute top-2 md:top-3 left-2 md:left-3">
+                        <span class="badge-new bg-red-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">2025</span>
                     </div>
-                    <div class="absolute bottom-3 left-3">
-                        <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">Featured</span>
+                    <div class="absolute bottom-2 md:bottom-3 left-2 md:left-3">
+                        <span class="bg-red-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">Featured</span>
                     </div>
                 </div>
-                <div class="p-5">
+                <div class="p-3 md:p-5">
                     <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Mercedes-Benz</p>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">S-Class Premium</h3>
-                    <div class="flex items-baseline mb-3">
-                        <span class="text-2xl font-bold text-gray-900">$95,</span>
-                        <span class="text-lg font-bold text-gray-900">000</span>
-                        <span class="text-sm text-gray-500 ml-2">inc</span>
+                    <h3 class="text-sm md:text-lg font-bold text-gray-900 mb-2">S-Class Premium</h3>
+                    <div class="flex items-baseline mb-2 md:mb-3">
+                        <span class="text-xl md:text-2xl font-bold text-gray-900">$95,</span>
+                        <span class="text-base md:text-lg font-bold text-gray-900">000</span>
                     </div>
-                    <div class="flex items-center text-xs text-gray-500 mb-4">
+                    <div class="hidden md:flex items-center text-xs text-gray-500 mb-4">
                         <span>Petrol</span>
                         <span class="mx-2">•</span>
                         <span>V8</span>
                         <span class="mx-2">•</span>
                         <span>0 km</span>
                     </div>
-                    <ul class="space-y-2 mb-4">
+                    <ul class="hidden md:block space-y-2 mb-4">
                         <li class="flex items-center text-xs text-gray-600">
                             <i class="fas fa-check-circle text-red-600 mr-2"></i>
                             Adaptive Cruise Control
@@ -399,11 +395,11 @@
                         </li>
                     </ul>
                     <div class="flex gap-2">
-                        <button class="flex-1 bg-black text-white py-2 rounded-lg text-sm font-semibold hover:bg-gray-800 transition">
-                            View Details
-                            <i class="fas fa-arrow-right ml-2"></i>
+                        <button onclick="openModal(2)" class="flex-1 bg-black text-white py-2 rounded-lg text-xs md:text-sm font-semibold hover:bg-gray-800 transition">
+                            View
+                            <i class="fas fa-arrow-right ml-1 md:ml-2"></i>
                         </button>
-                        <button class="px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                        <button class="hidden md:block px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
                             <i class="far fa-heart text-gray-600"></i>
                         </button>
                     </div>
@@ -415,27 +411,26 @@
                 <div class="relative">
                     <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=600&h=400&fit=crop" 
                          alt="F-150 Raptor" 
-                         class="w-full h-56 object-cover">
-                    <div class="absolute top-3 left-3">
-                        <span class="bg-orange-600 text-white text-xs px-3 py-1 rounded-full">Hot Deal</span>
+                         class="w-full h-40 md:h-56 object-cover">
+                    <div class="absolute top-2 md:top-3 left-2 md:left-3">
+                        <span class="bg-orange-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">Hot Deal</span>
                     </div>
                 </div>
-                <div class="p-5">
+                <div class="p-3 md:p-5">
                     <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Ford</p>
-                    <h3 class="text-lg font-bold text-gray-900 mb-2">F-150 Raptor</h3>
-                    <div class="flex items-baseline mb-3">
-                        <span class="text-2xl font-bold text-gray-900">$68,</span>
-                        <span class="text-lg font-bold text-gray-900">000</span>
-                        <span class="text-sm text-gray-500 ml-2">inc</span>
+                    <h3 class="text-sm md:text-lg font-bold text-gray-900 mb-2">F-150 Raptor</h3>
+                    <div class="flex items-baseline mb-2 md:mb-3">
+                        <span class="text-xl md:text-2xl font-bold text-gray-900">$68,</span>
+                        <span class="text-base md:text-lg font-bold text-gray-900">000</span>
                     </div>
-                    <div class="flex items-center text-xs text-gray-500 mb-4">
+                    <div class="hidden md:flex items-center text-xs text-gray-500 mb-4">
                         <span>Petrol</span>
                         <span class="mx-2">•</span>
                         <span>V8 Engine</span>
                         <span class="mx-2">•</span>
                         <span>5 km</span>
                     </div>
-                    <ul class="space-y-2 mb-4">
+                    <ul class="hidden md:block space-y-2 mb-4">
                         <li class="flex items-center text-xs text-gray-600">
                             <i class="fas fa-check-circle text-red-600 mr-2"></i>
                             Off-Road Package
@@ -446,11 +441,103 @@
                         </li>
                     </ul>
                     <div class="flex gap-2">
-                        <button class="flex-1 bg-black text-white py-2 rounded-lg text-sm font-semibold hover:bg-gray-800 transition">
-                            View Details
-                            <i class="fas fa-arrow-right ml-2"></i>
+                        <button onclick="openModal(3)" class="flex-1 bg-black text-white py-2 rounded-lg text-xs md:text-sm font-semibold hover:bg-gray-800 transition">
+                            View
+                            <i class="fas fa-arrow-right ml-1 md:ml-2"></i>
                         </button>
-                        <button class="px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                        <button class="hidden md:block px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                            <i class="far fa-heart text-gray-600"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vehicle Card 5 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=600&h=400&fit=crop" 
+                         alt="Accord Sport" 
+                         class="w-full h-40 md:h-56 object-cover">
+                    <div class="absolute top-2 md:top-3 left-2 md:left-3">
+                        <span class="badge-new bg-red-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">2024</span>
+                    </div>
+                </div>
+                <div class="p-3 md:p-5">
+                    <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Honda</p>
+                    <h3 class="text-sm md:text-lg font-bold text-gray-900 mb-2">Accord Sport</h3>
+                    <div class="flex items-baseline mb-2 md:mb-3">
+                        <span class="text-xl md:text-2xl font-bold text-gray-900">$32,</span>
+                        <span class="text-base md:text-lg font-bold text-gray-900">000</span>
+                    </div>
+                    <div class="hidden md:flex items-center text-xs text-gray-500 mb-4">
+                        <span>Petrol</span>
+                        <span class="mx-2">•</span>
+                        <span>Turbo</span>
+                        <span class="mx-2">•</span>
+                        <span>15,000 km</span>
+                    </div>
+                    <ul class="hidden md:block space-y-2 mb-4">
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            Turbo Engine
+                        </li>
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            Sport Package
+                        </li>
+                    </ul>
+                    <div class="flex gap-2">
+                        <button onclick="openModal(4)" class="flex-1 bg-black text-white py-2 rounded-lg text-xs md:text-sm font-semibold hover:bg-gray-800 transition">
+                            View
+                            <i class="fas fa-arrow-right ml-1 md:ml-2"></i>
+                        </button>
+                        <button class="hidden md:block px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                            <i class="far fa-heart text-gray-600"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+             <!-- Vehicle Card 5 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1542362567-b07e54358753?w=600&h=400&fit=crop" 
+                         alt="Accord Sport" 
+                         class="w-full h-40 md:h-56 object-cover">
+                    <div class="absolute top-2 md:top-3 left-2 md:left-3">
+                        <span class="badge-new bg-red-600 text-white text-xs px-2 md:px-3 py-1 rounded-full">2024</span>
+                    </div>
+                </div>
+                <div class="p-3 md:p-5">
+                    <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Honda</p>
+                    <h3 class="text-sm md:text-lg font-bold text-gray-900 mb-2">Accord Sport</h3>
+                    <div class="flex items-baseline mb-2 md:mb-3">
+                        <span class="text-xl md:text-2xl font-bold text-gray-900">$32,</span>
+                        <span class="text-base md:text-lg font-bold text-gray-900">000</span>
+                    </div>
+                    <div class="hidden md:flex items-center text-xs text-gray-500 mb-4">
+                        <span>Petrol</span>
+                        <span class="mx-2">•</span>
+                        <span>Turbo</span>
+                        <span class="mx-2">•</span>
+                        <span>15,000 km</span>
+                    </div>
+                    <ul class="hidden md:block space-y-2 mb-4">
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            Turbo Engine
+                        </li>
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            Sport Package
+                        </li>
+                    </ul>
+                    <div class="flex gap-2">
+                        <button onclick="openModal(4)" class="flex-1 bg-black text-white py-2 rounded-lg text-xs md:text-sm font-semibold hover:bg-gray-800 transition">
+                            View
+                            <i class="fas fa-arrow-right ml-1 md:ml-2"></i>
+                        </button>
+                        <button class="hidden md:block px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
                             <i class="far fa-heart text-gray-600"></i>
                         </button>
                     </div>
@@ -550,66 +637,363 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </div>
- <!-- CTA Section -->
-    <section class="bg-gradient-to-b from-gray-900 to-black py-20">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center">
-                <!-- Badge -->
-                <div class="inline-block bg-red-600 text-white text-xs font-semibold px-4 py-2 rounded-full mb-6">
-                    Start Your Journey
+
+            <!-- Vehicle Card 7 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=600&h=400&fit=crop" 
+                         alt="GLE SUV" 
+                         class="w-full h-56 object-cover">
+                    <div class="absolute top-3 left-3">
+                        <span class="badge-new bg-red-600 text-white text-xs px-3 py-1 rounded-full">2025</span>
+                    </div>
                 </div>
-                
-                <!-- Heading -->
-                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-6">
-                    Ready to Experience True Luxury?
-                </h2>
-                
-                <!-- Description -->
-                <p class="text-gray-400 max-w-3xl mx-auto mb-10">
-                    Your dream vehicle is waiting. Schedule a personalized test drive, explore our exclusive inventory, or speak with our luxury automotive specialists today.
-                </p>
-                
-                <!-- CTA Buttons -->
-                <div class="flex flex-col sm:flex-row gap-4 justify-center mb-16">
-                    <button class="bg-red-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-red-700 transition inline-flex items-center justify-center">
-                        Browse Inventory
-                        <i class="fas fa-arrow-right ml-2"></i>
-                    </button>
-                    <button class="bg-white text-black px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition">
-                        Schedule Test Drive
-                    </button>
-                    <button class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-black transition">
-                        Get Pre-Approved
-                    </button>
-                </div>
-                
-                <!-- Trust Badges -->
-                <div class="border-t border-gray-800 pt-12">
-                    <p class="text-gray-500 text-sm mb-6">Trusted by thousands of luxury car enthusiasts</p>
-                    <div class="flex flex-wrap justify-center items-center gap-8 text-gray-400 text-sm">
-                        <div class="flex items-center">
-                            <span class="font-semibold">BBB A+ Rated</span>
-                        </div>
-                        <div class="text-gray-700">•</div>
-                        <div class="flex items-center">
-                            <span class="font-semibold">5-Star Reviews</span>
-                        </div>
-                        <div class="text-gray-700">•</div>
-                        <div class="flex items-center">
-                            <span class="font-semibold">Certified Dealers</span>
-                        </div>
-                        <div class="text-gray-700">•</div>
-                        <div class="flex items-center">
-                            <span class="font-semibold">Nationwide Delivery</span>
-                        </div>
+                <div class="p-5">
+                    <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Mercedes-Benz</p>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">GLE SUV</h3>
+                    <div class="flex items-baseline mb-3">
+                        <span class="text-2xl font-bold text-gray-900">$72,</span>
+                        <span class="text-lg font-bold text-gray-900">000</span>
+                        <span class="text-sm text-gray-500 ml-2">inc</span>
+                    </div>
+                    <div class="flex items-center text-xs text-gray-500 mb-4">
+                        <span>Diesel</span>
+                        <span class="mx-2">•</span>
+                        <span>AWD</span>
+                        <span class="mx-2">•</span>
+                        <span>12,000 km</span>
+                    </div>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            All-Wheel Drive
+                        </li>
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            Premium Package
+                        </li>
+                    </ul>
+                    <div class="flex gap-2">
+                        <button onclick="openModal(6)" class="flex-1 bg-black text-white py-2 rounded-lg text-sm font-semibold hover:bg-gray-800 transition">
+                            View Details
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                        <button class="px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                            <i class="far fa-heart text-gray-600"></i>
+                        </button>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
 
+            <!-- Vehicle Card 8 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=600&h=400&fit=crop" 
+                         alt="X5 M Sport" 
+                         class="w-full h-56 object-cover">
+                    <div class="absolute top-3 left-3">
+                        <span class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">2024</span>
+                    </div>
+                </div>
+                <div class="p-5">
+                    <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">BMW</p>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">X5 M Sport</h3>
+                    <div class="flex items-baseline mb-3">
+                        <span class="text-2xl font-bold text-gray-900">$78,</span>
+                        <span class="text-lg font-bold text-gray-900">500</span>
+                        <span class="text-sm text-gray-500 ml-2">inc</span>
+                    </div>
+                    <div class="flex items-center text-xs text-gray-500 mb-4">
+                        <span>Petrol</span>
+                        <span class="mx-2">•</span>
+                        <span>Diesel</span>
+                        <span class="mx-2">•</span>
+                        <span>18,000 km</span>
+                    </div>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            M Sport Package
+                        </li>
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            Premium Audio
+                        </li>
+                    </ul>
+                    <div class="flex gap-2">
+                        <button onclick="openModal(7)" class="flex-1 bg-black text-white py-2 rounded-lg text-sm font-semibold hover:bg-gray-800 transition">
+                            View Details
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                        <button class="px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                            <i class="far fa-heart text-gray-600"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Vehicle Card 9 -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-sm card-hover">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=600&h=400&fit=crop" 
+                         alt="Stargazer GT-Line" 
+                         class="w-full h-56 object-cover">
+                    <div class="absolute top-3 left-3">
+                        <span class="bg-purple-600 text-white text-xs px-3 py-1 rounded-full">Premium</span>
+                    </div>
+                </div>
+                <div class="p-5">
+                    <p class="text-xs text-gray-500 uppercase tracking-wide mb-1">Hyundai</p>
+                    <h3 class="text-lg font-bold text-gray-900 mb-2">Stargazer GT-Line</h3>
+                    <div class="flex items-baseline mb-3">
+                        <span class="text-2xl font-bold text-gray-900">$28,</span>
+                        <span class="text-lg font-bold text-gray-900">500</span>
+                        <span class="text-sm text-gray-500 ml-2">inc</span>
+                    </div>
+                    <div class="flex items-center text-xs text-gray-500 mb-4">
+                        <span>Petrol</span>
+                        <span class="mx-2">•</span>
+                        <span>7-Seater</span>
+                        <span class="mx-2">•</span>
+                        <span>5,000 km</span>
+                    </div>
+                    <ul class="space-y-2 mb-4">
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            Smart Key
+                        </li>
+                        <li class="flex items-center text-xs text-gray-600">
+                            <i class="fas fa-check-circle text-red-600 mr-2"></i>
+                            LED Headlights
+                        </li>
+                    </ul>
+                    <div class="flex gap-2">
+                        <button onclick="openModal(8)" class="flex-1 bg-black text-white py-2 rounded-lg text-sm font-semibold hover:bg-gray-800 transition">
+                            View Details
+                            <i class="fas fa-arrow-right ml-2"></i>
+                        </button>
+                        <button class="px-4 border border-gray-300 rounded-lg hover:bg-gray-50 transition">
+                            <i class="far fa-heart text-gray-600"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Pagination -->
+        <div class="flex justify-center gap-2 mb-12">
+            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button class="px-4 py-2 bg-red-600 text-white rounded-lg">1</button>
+            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">2</button>
+            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">3</button>
+            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">...</button>
+            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">10</button>
+            <button class="px-4 py-2 border border-gray-300 rounded-lg hover:bg-gray-50">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="vehicleModal" class="fixed inset-0 bg-black/60 backdrop-blur-sm z-50 hidden items-center justify-center p-4" onclick="closeModalOnBackdrop(event)">
+        <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto modal-content" onclick="event.stopPropagation()">
+            <!-- Modal Header -->
+            <div class="sticky top-0 bg-white border-b border-gray-200 px-6 py-4 flex justify-between items-center">
+                <h2 class="text-xl font-bold text-gray-900">Vehicle Details</h2>
+                <button onclick="closeModal()" class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-gray-100 transition">
+                    <i class="fas fa-times text-gray-600 text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Modal Content -->
+            <div class="p-6">
+                <!-- Image Carousel -->
+                <div class="relative mb-6 rounded-xl overflow-hidden">
+                    <div id="modalCarousel" class="relative h-80">
+                        <img id="modalImage" src="" alt="Vehicle" class="w-full h-full object-cover">
+                        <button onclick="prevImage()" class="absolute left-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition">
+                            <i class="fas fa-chevron-left text-gray-900"></i>
+                        </button>
+                        <button onclick="nextImage()" class="absolute right-4 top-1/2 -translate-y-1/2 w-10 h-10 bg-white/90 rounded-full flex items-center justify-center hover:bg-white transition">
+                            <i class="fas fa-chevron-right text-gray-900"></i>
+                        </button>
+                        
+                        <!-- Image Indicators -->
+                        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2">
+                            <span class="w-2 h-2 bg-white rounded-full"></span>
+                            <span class="w-2 h-2 bg-white/50 rounded-full"></span>
+                            <span class="w-2 h-2 bg-white/50 rounded-full"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Top Actions -->
+                    <div class="absolute top-4 left-4">
+                        <span id="modalBadge" class="bg-red-600 text-white text-xs px-3 py-1 rounded-full">2025</span>
+                    </div>
+                    <div class="absolute top-4 right-4 flex gap-2">
+                        <button class="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-gray-100 transition">
+                            <i class="far fa-heart text-gray-900"></i>
+                        </button>
+                        <button class="w-10 h-10 bg-white rounded-full flex items-center justify-center hover:bg-gray-100 transition">
+                            <i class="fas fa-share-alt text-gray-900"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Vehicle Info -->
+                <div class="mb-6">
+                    <p id="modalBrand" class="text-sm text-gray-500 mb-1">Toyota</p>
+                    <h3 id="modalName" class="text-2xl font-bold text-gray-900 mb-3">Corolla Cross</h3>
+                    <div class="flex items-baseline">
+                        <span id="modalPrice" class="text-3xl font-bold text-gray-900">$33,000</span>
+                    </div>
+                </div>
+
+                <!-- Specs Grid -->
+                <div class="grid grid-cols-4 gap-4 mb-6">
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <i class="fas fa-cog text-red-600"></i>
+                        </div>
+                        <p class="text-xs text-gray-600 mb-1">Engine</p>
+                        <p id="modalEngine" class="text-sm font-semibold text-gray-900">Twin-Turbo V8</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <i class="fas fa-cogs text-red-600"></i>
+                        </div>
+                        <p class="text-xs text-gray-600 mb-1">Transmission</p>
+                        <p id="modalTransmission" class="text-sm font-semibold text-gray-900">9-Speed Automatic</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <i class="fas fa-gas-pump text-red-600"></i>
+                        </div>
+                        <p class="text-xs text-gray-600 mb-1">Fuel Type</p>
+                        <p id="modalFuel" class="text-sm font-semibold text-gray-900">Premium Gasoline</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mx-auto mb-2">
+                            <i class="fas fa-calendar text-red-600"></i>
+                        </div>
+                        <p class="text-xs text-gray-600 mb-1">Mileage</p>
+                        <p id="modalMileage" class="text-sm font-semibold text-gray-900">12,450 mi</p>
+                    </div>
+                </div>
+
+                <!-- Key Features -->
+                <div class="mb-6">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-key text-red-600 mr-2"></i>
+                        <h4 class="font-bold text-gray-900">Key Features</h4>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="flex items-center text-sm text-gray-700">
+                            <span class="w-2 h-2 bg-red-600 rounded-full mr-2"></span>
+                            Toyota Safety Sense
+                        </div>
+                        <div class="flex items-center text-sm text-gray-700">
+                            <span class="w-2 h-2 bg-red-600 rounded-full mr-2"></span>
+                            Hybrid System
+                        </div>
+                        <div class="flex items-center text-sm text-gray-700">
+                            <span class="w-2 h-2 bg-red-600 rounded-full mr-2"></span>
+                            AWD
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Premium Highlights -->
+                <div class="mb-6">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-shield-alt text-red-600 mr-2"></i>
+                        <h4 class="font-bold text-gray-900">Premium Highlights</h4>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                        <div class="flex items-start text-sm text-gray-600">
+                            <span class="w-1.5 h-1.5 bg-gray-400 rounded-full mr-2 mt-1.5 flex-shrink-0"></span>
+                            <span>Premium leather interior with heated and ventilated seats</span>
+                        </div>
+                        <div class="flex items-start text-sm text-gray-600">
+                            <span class="w-1.5 h-1.5 bg-gray-400 rounded-full mr-2 mt-1.5 flex-shrink-0"></span>
+                            <span>Advanced driver assistance systems</span>
+                        </div>
+                        <div class="flex items-start text-sm text-gray-600">
+                            <span class="w-1.5 h-1.5 bg-gray-400 rounded-full mr-2 mt-1.5 flex-shrink-0"></span>
+                            <span>Premium sound system with 3D surround</span>
+                        </div>
+                        <div class="flex items-start text-sm text-gray-600">
+                            <span class="w-1.5 h-1.5 bg-gray-400 rounded-full mr-2 mt-1.5 flex-shrink-0"></span>
+                            <span>Panoramic sunroof with power shade</span>
+                        </div>
+                        <div class="flex items-start text-sm text-gray-600">
+                            <span class="w-1.5 h-1.5 bg-gray-400 rounded-full mr-2 mt-1.5 flex-shrink-0"></span>
+                            <span>Adaptive LED headlights with high beam assist</span>
+                        </div>
+                        <div class="flex items-start text-sm text-gray-600">
+                            <span class="w-1.5 h-1.5 bg-gray-400 rounded-full mr-2 mt-1.5 flex-shrink-0"></span>
+                            <span>Wireless smartphone integration (Apple CarPlay & Android Auto)</span>
+                        </div>
+                        <div class="flex items-start text-sm text-gray-600">
+                            <span class="w-1.5 h-1.5 bg-gray-400 rounded-full mr-2 mt-1.5 flex-shrink-0"></span>
+                            <span>360-degree camera system</span>
+                        </div>
+                        <div class="flex items-start text-sm text-gray-600">
+                            <span class="w-1.5 h-1.5 bg-gray-400 rounded-full mr-2 mt-1.5 flex-shrink-0"></span>
+                            <span>Heads-up display with navigation</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Financing -->
+                <div class="bg-red-50 rounded-xl p-6 mb-6">
+                    <div class="flex items-center mb-3">
+                        <i class="fas fa-credit-card text-red-600 mr-2"></i>
+                        <h4 class="font-bold text-gray-900">Financing Available</h4>
+                    </div>
+                    <p class="text-sm text-gray-700 mb-4">
+                        Flexible financing options starting from as low as 3.9% APR. Get pre-approved in minutes.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-white rounded-lg p-4">
+                            <p class="text-xs text-gray-600 mb-1">Estimated Monthly</p>
+                            <p class="text-2xl font-bold text-red-600">$760/mo</p>
+                            <p class="text-xs text-gray-500">60 months @ 4.9% APR</p>
+                        </div>
+                        <div class="bg-white rounded-lg p-4">
+                            <p class="text-xs text-gray-600 mb-1">Down Payment</p>
+                            <p class="text-2xl font-bold text-red-600">$7,600</p>
+                            <p class="text-xs text-gray-500">20% recommended</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="grid grid-cols-3 gap-3">
+                    <button class="col-span-2 bg-red-600 text-white py-3 rounded-lg font-semibold hover:bg-red-700 transition flex items-center justify-center">
+                        <i class="fas fa-credit-card mr-2"></i>
+                        Get Financing
+                    </button>
+                    <button class="border-2 border-gray-300 text-gray-900 py-3 rounded-lg font-semibold hover:bg-gray-50 transition flex items-center justify-center">
+                        <i class="fas fa-phone mr-2"></i>
+                        Call
+                    </button>
+                </div>
+                <button class="w-full mt-3 border-2 border-gray-300 text-gray-900 py-3 rounded-lg font-semibold hover:bg-gray-50 transition">
+                    Schedule Test Drive
+                </button>
+
+                <p class="text-xs text-gray-500 text-center mt-4">
+                    *Financing subject to credit approval. Monthly payment estimates are for illustration purposes only. Actual rates and terms may vary based on creditworthiness and other factors.
+                </p>
+            </div>
+        </div>
+    </div>
+
+   
     <!-- Footer -->
     <footer class="bg-black border-t border-gray-800 py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -617,7 +1001,7 @@
                 <!-- Brand Column -->
                 <div>
                     <div class="flex items-center space-x-2 mb-4">
-                       <img src=".,/assets/logos/logo-svg.svg" alt="logo">
+                       <img src="../assets/logos/logo-svg.svg" alt="logo">
                     </div>
                     <p class="text-gray-400 text-sm mb-6">
                         Redefining luxury automotive experiences with premium vehicles and exceptional service.
@@ -687,11 +1071,229 @@
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        // Vehicle Data
+        const vehicles = [
+            {
+                brand: 'Toyota',
+                name: 'Corolla Cross',
+                price: '$35,000',
+                image: 'https://images.unsplash.com/photo-1617531653520-bd466a18f2a8?w=800&h=600&fit=crop',
+                badge: 'New',
+                engine: 'Hybrid 2.0L',
+                transmission: '9-Speed Automatic',
+                fuel: 'Petrol/Hybrid',
+                mileage: '0 km',
+                features: ['Toyota Safety Sense', 'Hybrid System', 'AWD']
+            },
+            {
+                brand: 'Toyota',
+                name: 'Camry LE',
+                price: '$30,000',
+                image: 'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?w=800&h=600&fit=crop',
+                badge: '2025',
+                engine: 'Hybrid 2.5L',
+                transmission: '8-Speed Automatic',
+                fuel: 'Petrol/Hybrid',
+                mileage: '10,000 km',
+                features: ['Hybrid Engine', 'Fuel Efficient', 'Smart Key']
+            },
+            {
+                brand: 'Mercedes-Benz',
+                name: 'S-Class Premium',
+                price: '$95,000',
+                image: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&h=600&fit=crop',
+                badge: '2025',
+                engine: 'Twin-Turbo V8',
+                transmission: '9-Speed Automatic',
+                fuel: 'Premium Gasoline',
+                mileage: '0 km',
+                features: ['Adaptive Cruise Control', 'Premium Audio', 'Panoramic Sunroof']
+            },
+            {
+                brand: 'Ford',
+                name: 'F-150 Raptor',
+                price: '$68,000',
+                image: 'https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&h=600&fit=crop',
+                badge: 'Hot Deal',
+                engine: 'V8 EcoBoost',
+                transmission: '10-Speed Automatic',
+                fuel: 'Premium Gasoline',
+                mileage: '5 km',
+                features: ['Off-Road Package', 'Terrain Management', '4WD']
+            },
+            {
+                brand: 'Honda',
+                name: 'Accord Sport',
+                price: '$32,000',
+                image: 'https://images.unsplash.com/photo-1542362567-b07e54358753?w=800&h=600&fit=crop',
+                badge: '2024',
+                engine: 'Turbo 1.5L',
+                transmission: 'CVT Automatic',
+                fuel: 'Premium Gasoline',
+                mileage: '15,000 km',
+                features: ['Turbo Engine', 'Sport Package', 'Honda Sensing']
+            },
+            {
+                brand: 'Hyundai',
+                name: 'Tucson Hybrid',
+                price: '$38,000',
+                image: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&h=600&fit=crop',
+                badge: 'Eco',
+                engine: 'Hybrid 1.6L Turbo',
+                transmission: '6-Speed Automatic',
+                fuel: 'Petrol/Hybrid',
+                mileage: '8,000 km',
+                features: ['Panoramic Sunroof', 'Wireless Charging', 'AWD']
+            },
+            {
+                brand: 'Mercedes-Benz',
+                name: 'GLE SUV',
+                price: '$72,000',
+                image: 'https://images.unsplash.com/photo-1617531653332-bd46c24f2068?w=800&h=600&fit=crop',
+                badge: '2025',
+                engine: 'Diesel 3.0L',
+                transmission: '9-Speed Automatic',
+                fuel: 'Diesel',
+                mileage: '12,000 km',
+                features: ['All-Wheel Drive', 'Premium Package', 'Air Suspension']
+            },
+            {
+                brand: 'BMW',
+                name: 'X5 M Sport',
+                price: '$78,500',
+                image: 'https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&h=600&fit=crop',
+                badge: '2024',
+                engine: 'Twin-Turbo I6',
+                transmission: '8-Speed Automatic',
+                fuel: 'Premium Gasoline',
+                mileage: '18,000 km',
+                features: ['M Sport Package', 'Premium Audio', 'Adaptive Suspension']
+            },
+            {
+                brand: 'Hyundai',
+                name: 'Stargazer GT-Line',
+                price: '$28,500',
+                image: 'https://images.unsplash.com/photo-1555215695-3004980ad54e?w=800&h=600&fit=crop',
+                badge: 'Premium',
+                engine: '1.5L Turbo',
+                transmission: 'CVT',
+                fuel: 'Petrol',
+                mileage: '5,000 km',
+                features: ['Smart Key', 'LED Headlights', '7-Seater']
+            }
+        ];
+
+        let currentVehicleIndex = 0;
+        let currentImageIndex = 0;
+
+        // Open Modal
+        function openModal(index) {
+            currentVehicleIndex = index;
+            currentImageIndex = 0;
+            const vehicle = vehicles[index];
+            const modal = document.getElementById('vehicleModal');
+            
+            // Populate modal with vehicle data
+            document.getElementById('modalImage').src = vehicle.image;
+            document.getElementById('modalBrand').textContent = vehicle.brand;
+            document.getElementById('modalName').textContent = vehicle.name;
+            document.getElementById('modalPrice').textContent = vehicle.price;
+            document.getElementById('modalBadge').textContent = vehicle.badge;
+            document.getElementById('modalEngine').textContent = vehicle.engine;
+            document.getElementById('modalTransmission').textContent = vehicle.transmission;
+            document.getElementById('modalFuel').textContent = vehicle.fuel;
+            document.getElementById('modalMileage').textContent = vehicle.mileage;
+            
+            // Show modal with animation
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+            
+            // Animate modal content
+            setTimeout(() => {
+                const modalContent = modal.querySelector('.modal-content');
+                modalContent.style.transform = 'scale(1)';
+                modalContent.style.opacity = '1';
+            }, 10);
+        }
+
+        // Close Modal
+        function closeModal() {
+            const modal = document.getElementById('vehicleModal');
+            const modalContent = modal.querySelector('.modal-content');
+            
+            modalContent.style.transform = 'scale(0.95)';
+            modalContent.style.opacity = '0';
+            
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = 'auto';
+            }, 200);
+        }
+
+        // Close modal when clicking backdrop
+        function closeModalOnBackdrop(event) {
+            if (event.target.id === 'vehicleModal') {
+                closeModal();
+            }
+        }
+
+        // Previous Image
+        function prevImage() {
+            // In a real implementation, you would cycle through multiple images
+            console.log('Previous image');
+        }
+
+        // Next Image
+        function nextImage() {
+            // In a real implementation, you would cycle through multiple images
+            console.log('Next image');
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const modal = document.getElementById('vehicleModal');
+                if (!modal.classList.contains('hidden')) {
+                    closeModal();
+                }
+            }
         });
-        
-        // Smooth Scroll
+
+        // Initialize modal content styles
+        window.addEventListener('DOMContentLoaded', () => {
+            const modalContent = document.querySelector('.modal-content');
+            if (modalContent) {
+                modalContent.style.transform = 'scale(0.95)';
+                modalContent.style.opacity = '0';
+                modalContent.style.transition = 'all 0.3s ease';
+            }
+        });
+
+        // Range slider value display
+        const rangeInputs = document.querySelectorAll('.range-slider');
+        rangeInputs.forEach(input => {
+            input.addEventListener('input', (e) => {
+                const label = e.target.previousElementSibling;
+                if (label) {
+                    const value = parseInt(e.target.value).toLocaleString();
+                    if (label.textContent.includes('Price')) {
+                        label.textContent = `Price Range: ${value}`;
+                    } else if (label.textContent.includes('Mileage')) {
+                        label.textContent = `Mileage: 0 km - ${value} km`;
+                    }
+                }
+            });
+        });
+
+        // Smooth scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
@@ -703,40 +1305,6 @@
                     });
                 }
             });
-        });
-        
-        // Navbar Background on Scroll
-        window.addEventListener('scroll', () => {
-            const nav = document.querySelector('nav');
-            if (window.scrollY > 50) {
-                nav.classList.add('bg-black');
-            } else {
-                nav.classList.remove('bg-black');
-                nav.classList.add('bg-black/90');
-            }
-        });
-        
-        // Intersection Observer for Animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.opacity = '1';
-                    entry.target.style.transform = 'translateY(0)';
-                }
-            });
-        }, observerOptions);
-        
-        // Observe all feature cards
-        document.querySelectorAll('.feature-card').forEach(card => {
-            card.style.opacity = '0';
-            card.style.transform = 'translateY(30px)';
-            card.style.transition = 'all 0.6s ease-out';
-            observer.observe(card);
         });
     </script>
 </body>
